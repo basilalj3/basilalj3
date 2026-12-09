@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:7F00FF,100:00D4FF&height=230&section=header&text=Basil%20Aljabri&fontSize=70&fontColor=ffffff&fontAlignY=42&animation=twinkling&stroke=ffffff&strokeWidth=1&desc=Software%20Developer%20in%20the%20making&descSize=20&descAlignY=64" width="100%" alt="header"/>
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:7F00FF,100:00D4FF&height=200&section=header&text=Basil%20Aljabri&fontSize=64&fontColor=ffffff&fontAlignY=40&animation=fadeIn&desc=Software%20Developer%20in%20the%20making&descSize=20&descAlignY=62" width="100%" alt="header"/>
 </p>
 
 <p align="center">
