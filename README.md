@@ -1,50 +1,46 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:7F00FF,100:00D4FF&height=200&section=header&text=Basil%20Aljabri&fontSize=64&fontColor=ffffff&fontAlignY=40&animation=fadeIn&desc=Software%20Developer%20in%20the%20making&descSize=20&descAlignY=62" width="100%" alt="header"/>
+  <img src="./assets/banner.svg" width="100%" alt="Basil Aljabri"/>
 </p>
 
 <p align="center">
   <a href="https://github.com/basilalj3">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=A855F7&center=true&vCenter=true&width=600&lines=Java+%26+Object-Oriented+Programming;Building+apps+with+Dart+%26+Flutter;Learning+Linux+and+Networking;Open+to+Co-op+opportunities+(2027)" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=8B5CF6&center=true&vCenter=true&width=600&lines=Java+%26+Object-Oriented+Programming;Building+apps+with+Dart+%26+Flutter;Learning+Linux+and+Networking;Open+to+Co-op+opportunities+(2027)" alt="Typing SVG"/>
   </a>
 </p>
 
 <p align="center">
   <a href="mailto:basilaljabri3@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://www.linkedin.com/in/basil-aljabri"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <img src="https://komarev.com/ghpvc/?username=basilalj3&style=for-the-badge&color=7F00FF&label=Profile+Views" alt="Profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=basilalj3&style=for-the-badge&color=8B5CF6&label=Profile+Views" alt="Profile views"/>
 </p>
 
 ---
 
-## 👋 About Me
+## About Me
+
+I'm a third-year Computer Science student at Umm Al-Qura University in Makkah. I like understanding how things work under the hood, then building them myself, and I learn best by turning what I study into small, finished projects.
 
 <table>
   <tr>
-    <td width="60%" valign="top">
-
-I'm **Basil**, a third-year **Computer Science** student at **Umm Al-Qura University** in Makkah.
-
-I enjoy turning ideas into working software, from **Java** programs built on solid **OOP** design, to **relational databases**, to **cross-platform apps with Flutter**.
-
-I'm now looking for a **Co-op training** opportunity (Jan to Aug 2027) where I can learn from a real team and contribute to real projects.
-
-</td>
-    <td width="40%" valign="top">
-
-**⚡ Quick facts**
-
-- 🎓 CS student, 3rd year
-- 📍 Makkah, Saudi Arabia
-- 💪 Strongest in Java & OOP
-- 🧹 I care about clean, readable code
-- 🤝 Open to Co-op 2027
-
-</td>
+    <td width="33%" valign="top">
+      <h4>Object-Oriented Design</h4>
+      Java is my strongest language. I enjoy designing clean class structures with interfaces, abstraction, and polymorphism.
+    </td>
+    <td width="33%" valign="top">
+      <h4>Databases</h4>
+      I design relational schemas in MySQL with proper constraints, and write queries with joins, subqueries, and views.
+    </td>
+    <td width="33%" valign="top">
+      <h4>App Development</h4>
+      I build cross-platform apps with Flutter and Dart, keeping the logic separate, tested, and responsive.
+    </td>
   </tr>
 </table>
 
-## 🌱 What I'm Learning Now
+<p align="center"><b>Looking for a Co-op training opportunity, January to August 2027.</b></p>
+
+## Currently Learning
 
 <table align="center">
   <tr>
@@ -71,7 +67,7 @@ I'm now looking for a **Co-op training** opportunity (Jan to Aug 2027) where I c
   </tr>
 </table>
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <p align="center">
   <b>Languages &amp; Frameworks</b><br/><br/>
@@ -88,25 +84,25 @@ I'm now looking for a **Co-op training** opportunity (Jan to Aug 2027) where I c
   <img src="https://skillicons.dev/icons?i=linux,ubuntu,html,css,js&theme=dark" alt="Learning"/>
 </p>
 
-## 🚀 Featured Projects
+## Featured Projects
 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h3>🧩 <a href="https://github.com/basilalj3/sudoku-flutter-dart">Sudoku</a></h3>
+      <h3><a href="https://github.com/basilalj3/sudoku-flutter-dart">Sudoku</a></h3>
       Sudoku game with a pure Dart core: backtracking solver, validator, unit tests, JIT vs AOT benchmark, and a Windows app that solves puzzles on a background isolate.
       <br/><br/>
       <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white"/>
       <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
     </td>
     <td width="33%" valign="top">
-      <h3>📚 <a href="https://github.com/basilalj3/library-management-system">Library System</a></h3>
+      <h3><a href="https://github.com/basilalj3/library-management-system">Library System</a></h3>
       Library management system showing OOP design: abstract classes, interfaces, polymorphic late fees, custom exceptions, and sorted collections.
       <br/><br/>
       <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
     </td>
     <td width="33%" valign="top">
-      <h3>💧 <a href="https://github.com/basilalj3/water-delivery-database">Water Delivery DB</a></h3>
+      <h3><a href="https://github.com/basilalj3/water-delivery-database">Water Delivery DB</a></h3>
       Relational database for a water delivery service in Makkah and Jeddah with integrity constraints, joins, subqueries, and a reporting view.
       <br/><br/>
       <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
@@ -114,7 +110,7 @@ I'm now looking for a **Co-op training** opportunity (Jan to Aug 2027) where I c
   </tr>
 </table>
 
-## 🤝 Let's Connect
+## Let's Connect
 
 <p align="center">
   Open to <b>Co-op</b> and internship opportunities. Feel free to reach out at <b>basilaljabri3@gmail.com</b>
@@ -122,5 +118,5 @@ I'm now looking for a **Co-op training** opportunity (Jan to Aug 2027) where I c
 
 <!-- Footer -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,100:7F00FF&height=120&section=footer" width="100%" alt="footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:8b5cf6,100:22d3ee&height=4&section=footer" width="100%" alt=""/>
 </p>

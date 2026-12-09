@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0f1a"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+    <clipPath id="round"><rect width="1200" height="320" rx="24"/></clipPath>
+    <style>
+      .name { font: 700 68px 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif; fill: #ffffff; letter-spacing: -1px; }
+      .role { font: 500 24px 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif; fill: #cbd5e1; }
+      .tag  { font: 600 15px 'Consolas', 'Fira Code', monospace; fill: #e2e8f0; }
+      .code { font: 500 16px 'Consolas', 'Fira Code', monospace; }
+      .fade { opacity: 0; animation: in 1s ease-out forwards; }
+      .d2 { animation-delay: .25s; } .d3 { animation-delay: .5s; } .d4 { animation-delay: .75s; }
+      @keyframes in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+      .float { animation: float 6s ease-in-out infinite; }
+      @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+      .cursor { animation: blink 1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <circle cx="1020" cy="40" r="260" fill="url(#glow1)"/>
+    <circle cx="120" cy="320" r="240" fill="url(#glow2)"/>
+    <rect x="0" y="316" width="1200" height="4" fill="url(#accent)"/>
+  </g>
+
+  <!-- Left: text -->
+  <g class="fade">
+    <rect x="72" y="70" width="56" height="5" rx="2.5" fill="url(#accent)"/>
+  </g>
+  <text x="70" y="148" class="name fade d2">Basil Aljabri</text>
+  <text x="72" y="190" class="role fade d3">Computer Science Student  ·  Umm Al-Qura University</text>
+
+  <g class="fade d4">
+    <rect x="72" y="220" width="78" height="34" rx="17" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12"/>
+    <text x="111" y="242" text-anchor="middle" class="tag">Java</text>
+    <rect x="160" y="220" width="96" height="34" rx="17" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12"/>
+    <text x="208" y="242" text-anchor="middle" class="tag">Flutter</text>
+    <rect x="266" y="220" width="70" height="34" rx="17" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12"/>
+    <text x="301" y="242" text-anchor="middle" class="tag">SQL</text>
+    <rect x="346" y="220" width="84" height="34" rx="17" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.12"/>
+    <text x="388" y="242" text-anchor="middle" class="tag">Linux</text>
+  </g>
+
+  <!-- Right: code window -->
+  <g class="float">
+    <g transform="translate(790 70)">
+      <rect width="340" height="184" rx="14" fill="#0f172a" fill-opacity="0.85" stroke="#ffffff" stroke-opacity="0.10"/>
+      <circle cx="22" cy="22" r="6" fill="#f87171"/>
+      <circle cx="42" cy="22" r="6" fill="#fbbf24"/>
+      <circle cx="62" cy="22" r="6" fill="#34d399"/>
+      <line x1="0" y1="44" x2="340" y2="44" stroke="#ffffff" stroke-opacity="0.08"/>
+      <text x="22" y="78" class="code"><tspan fill="#c084fc">final</tspan><tspan fill="#e2e8f0"> me = </tspan><tspan fill="#22d3ee">Developer</tspan><tspan fill="#e2e8f0">(</tspan></text>
+      <text x="42" y="104" class="code"><tspan fill="#94a3b8">city: </tspan><tspan fill="#86efac">'Makkah'</tspan><tspan fill="#e2e8f0">,</tspan></text>
+      <text x="42" y="130" class="code"><tspan fill="#94a3b8">openTo: </tspan><tspan fill="#86efac">'Co-op 2027'</tspan><tspan fill="#e2e8f0">,</tspan></text>
+      <text x="22" y="156" class="code"><tspan fill="#e2e8f0">);</tspan></text>
+      <rect x="44" y="143" width="9" height="17" fill="#22d3ee" class="cursor"/>
+    </g>
+  </g>
+</svg>
