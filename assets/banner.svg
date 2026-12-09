@@ -70,7 +70,7 @@
       <circle cx="62" cy="22" r="6" fill="#34d399"/>
       <line x1="0" y1="44" x2="340" y2="44" stroke="#ffffff" stroke-opacity="0.08"/>
       <text x="22" y="78" class="code"><tspan fill="#c084fc">final</tspan><tspan fill="#e2e8f0"> me = </tspan><tspan fill="#22d3ee">Developer</tspan><tspan fill="#e2e8f0">(</tspan></text>
-      <text x="42" y="104" class="code"><tspan fill="#94a3b8">city: </tspan><tspan fill="#86efac">'Makkah'</tspan><tspan fill="#e2e8f0">,</tspan></text>
+      <text x="42" y="104" class="code"><tspan fill="#94a3b8">loves: </tspan><tspan fill="#86efac">'Clean code'</tspan><tspan fill="#e2e8f0">,</tspan></text>
       <text x="42" y="130" class="code"><tspan fill="#94a3b8">openTo: </tspan><tspan fill="#86efac">'Co-op 2027'</tspan><tspan fill="#e2e8f0">,</tspan></text>
       <text x="22" y="156" class="code"><tspan fill="#e2e8f0">);</tspan></text>
       <rect x="44" y="143" width="9" height="17" fill="#22d3ee" class="cursor"/>

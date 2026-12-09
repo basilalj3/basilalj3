@@ -19,7 +19,7 @@
 
 ## About Me
 
-I'm a third-year Computer Science student at Umm Al-Qura University in Makkah. I like understanding how things work under the hood, then building them myself, and I learn best by turning what I study into small, finished projects.
+I'm a third-year Computer Science student at Umm Al-Qura University. I like understanding how things work under the hood, then building them myself, and I learn best by turning what I study into small, finished projects.
 
 <table>
   <tr>
