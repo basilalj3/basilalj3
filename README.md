@@ -19,6 +19,7 @@
 - **Computer Networking**: OSI and TCP/IP models, IP addressing and subnetting, routing, and core protocols (HTTP, DNS, DHCP)
 - **Flutter & Dart**: building cross-platform mobile apps
 - **Web Development**: the fundamentals of building websites
+- **Linux**: the command line, file system and permissions, package management, and shell basics (Ubuntu / Linux Mint)
 
 ## Tech Stack
 **Languages**
@@ -41,6 +42,7 @@
 | Project | Description | Tech |
 |---|---|---|
 | [Library Management System](https://github.com/basilalj3/library-management-system) | Library system demonstrating OOP design: abstract classes, interfaces, polymorphic late fees, custom exceptions, and sorted collections | Java |
+| [Sudoku (Dart & Flutter)](https://github.com/basilalj3/sudoku-flutter-dart) | Sudoku game with a pure Dart core: backtracking solver, validator, unit tests, JIT vs AOT benchmark, and a Windows app that solves puzzles on a background isolate | Dart, Flutter |
 | [Water Delivery Database](https://github.com/basilalj3/water-delivery-database) | Relational database for a water delivery service in Makkah and Jeddah with integrity constraints, joins, subqueries, and a reporting view | MySQL |
 
 ## Contact
